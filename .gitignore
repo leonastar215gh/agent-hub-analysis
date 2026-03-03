@@ -1,0 +1,30 @@
+# === Generated reports / artifacts ===
+agent-hub-analysis/output/
+
+# If you generate ad-hoc reports/caches at repo root, keep them out of git:
+agent-hub-summary-*.html
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+env/
+
+# === OS / Editor ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# === Logs ===
+*.log
+
